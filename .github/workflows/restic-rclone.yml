@@ -11,8 +11,6 @@ on:
       - '!.github/**'
       - '!AGENTS.md'
       - '.github/workflows/restic-rclone.yml'
-  schedule:
-    - cron: '7 4 * * *'
   workflow_dispatch:
 
 permissions:
